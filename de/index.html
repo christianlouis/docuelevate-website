@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocuElevate: deine Post, gelesen, getrennt und abgelegt</title>
+<meta name="description" content="Leg den ganzen Poststapel in den Scanner. DocuElevate macht daraus einzelne, benannte Dokumente und legt jedes bei der richtigen Person ab. Open Source, auch zum Selbstbetreiben.">
+<link rel="canonical" href="https://www.docuelevate.org/de/">
+<link rel="alternate" hreflang="en" href="https://www.docuelevate.org/">
+<link rel="alternate" hreflang="de" href="https://www.docuelevate.org/de/">
+<link rel="alternate" hreflang="x-default" href="https://www.docuelevate.org/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DocuElevate: deine Post, gelesen, getrennt und abgelegt">
+<meta property="og:description" content="Leg den ganzen Poststapel in den Scanner. DocuElevate macht daraus einzelne, benannte Dokumente und legt jedes bei der richtigen Person ab. Open Source, auch zum Selbstbetreiben.">
+<meta property="og:url" content="https://www.docuelevate.org/de/">
+<meta property="og:image" content="https://www.docuelevate.org/assets/img/og-de.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/de/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m17.212 20.404l-.108-.885q-.57-.125-.938-.33q-.368-.204-.7-.577l-.835.334l-.539-.815l.689-.577q-.165-.531-.165-1.035t.165-1.034l-.689-.577l.539-.816l.835.335q.332-.393.7-.588q.369-.195.938-.32l.108-.885h1l.107.885q.57.125.938.32t.7.588l.835-.335l.539.816l-.689.576q.166.531.166 1.035t-.166 1.035l.689.577l-.539.815l-.834-.335q-.333.373-.701.578q-.369.205-.938.33l-.107.885zm.5-1.731q.882 0 1.518-.635q.636-.636.636-1.519t-.636-1.518t-1.518-.636t-1.519.636t-.635 1.518t.635 1.519t1.518.635M4 18V6v4.435V10zm.616 1q-.691 0-1.153-.462T3 17.384V6.616q0-.691.463-1.153T4.615 5h4.981l2 2h7.789q.69 0 1.153.463T21 8.616v2.294q-.238-.152-.479-.265q-.24-.112-.521-.21v-1.82q0-.269-.173-.442T19.385 8h-8.19l-2-2h-4.58q-.269 0-.442.173T4 6.616v10.769q0 .269.173.442t.443.173h6.748q.055.275.131.515t.186.485z"/></svg>DocuElevate</a>
+<nav aria-label="Hauptnavigation"><a href="#ablauf">Ablauf</a><a href="#fuer-wen">Für wen</a><a href="#daten">Deine Daten</a><a href="#selbst">Selbst betreiben</a><a href="https://app.docuelevate.org/login">Anmelden</a><a href="/" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main id="main">
+<section class="band blue hero"><div class="wrap">
+<div><h1>Deine Post, gelesen, getrennt und abgelegt</h1><p>Leg den ganzen Stapel in den Scanner. DocuElevate macht daraus einzelne Dokumente mit klaren Namen und legt jedes bei der richtigen Person ab, dort, wo deine Dateien schon sind.</p>
+<div class="cta"><a class="btn" href="#selbst">Selbst installieren</a><a class="btn line" href="#ablauf">So funktioniert es</a></div></div>
+<div class="sorter" role="group" aria-label="Aus einem gemischten Scan werden vier Dokumente für drei Empfänger">
+<div class="scan"><span class="pile" aria-hidden="true"><i></i><i></i><i></i></span><div><b>Ein Scan</b><span class="file">scan-20261214183022.pdf</span><br>10 Seiten, bunt gemischt</div></div>
+<div class="tray" style="--c:#f2a93b"><div class="who">Anna</div><ul><li><span class="pages" aria-hidden="true"><i class=pg></i><i class=pg></i><i class=pg></i></span><span class="file"><span>2026-12-08_</span><wbr><span>Krankenkasse_</span><wbr><span>Bescheid.pdf</span></span></li><li><span class="pages" aria-hidden="true"><i class=pg></i></span><span class="file"><span>2026-12-10_</span><wbr><span>Zahnarzt_</span><wbr><span>Rechnung.pdf</span></span></li></ul></div>
+<div class="tray" style="--c:#1b7f86"><div class="who">Ben</div><ul><li><span class="pages" aria-hidden="true"><i class=pg></i><i class=pg></i><i class=pg></i><i class=pg></i></span><span class="file"><span>2026-12-09_</span><wbr><span>Finanzamt_</span><wbr><span>Steuerbescheid.pdf</span></span></li></ul></div>
+<div class="tray" style="--c:#1e40af"><div class="who">Alle</div><ul><li><span class="pages" aria-hidden="true"><i class=pg></i><i class=pg></i></span><span class="file"><span>2026-12-11_</span><wbr><span>Stadtwerke_</span><wbr><span>Abschlag.pdf</span></span></li></ul></div>
+<p class="note">Beispiel mit erfundenen Dokumenten. <button type="button" id="sort-again" hidden>Noch einmal sortieren</button></p>
+</div></div></section>
+
+<section class="band" id="ablauf"><div class="wrap"><h2>Einmal scannen, alles kommt an</h2>
+<ol class="steps">
+<li><h3>Stapel einlegen</h3><p>Scanner, Handyfoto, E-Mail-Postfach oder Upload: Alles landet in derselben Poststelle. Mit gedruckten Trennblättern trennst du einen Stapel zuverlässig, auch ganz ohne KI.</p></li>
+<li><h3>Lesen und trennen</h3><p>DocuElevate erkennt Absender, Datum und Art und gibt jedem Dokument einen Namen. Auf Wunsch findet die KI die Trennstellen selbst. Ist sie sich nicht sicher, bleibt der Scan zusammen und wartet auf dich.</p></li>
+<li><h3>Beim Richtigen ablegen</h3><p>Jede Person bekommt ihre Post in ihren eigenen Speicher. Fehlt laut Seitenzahl ein Blatt, siehst du das sofort und nicht erst, wenn das Original im Altpapier liegt.</p></li>
+</ol>
+<figure><img src="/assets/img/screens-de.webp" width="2000" height="871" alt="So schlägt DocuElevate vor, einen Scan in vier Dokumente zu trennen. Die Briefe sind erfunden." loading=lazy><figcaption>So schlägt DocuElevate vor, einen Scan in vier Dokumente zu trennen. Die Briefe sind erfunden.</figcaption></figure>
+</div></section>
+
+<section class="band sky"><div class="wrap"><h2>Warum es DocuElevate gibt</h2>
+<div class="story">
+<article><img src="/assets/img/story-1.webp" width="1024" height="1024" alt="Christian legt am aufgeräumten Schreibtisch ein Blatt in den Scanner" loading=lazy><div><h3>Es fing ordentlich an</h3><p>Christian scannte jeden Brief, jede Rechnung und jeden Beleg. Die Dateien hießen <span class="file">scan-20190314182207.pdf</span>, und eine Weile ging das gut.</p></div></article>
+<article><img src="/assets/img/story-2.webp" width="1024" height="1024" alt="Christian steht am Briefkasten, beide Arme voller Briefe, einige fallen herunter" loading=lazy><div><h3>Dann kam die Post der anderen dazu</h3><p>Ein Briefkasten, ein Scanner, mehrere Menschen. Die Krankenkasse lag neben dem Finanzamt und den Stadtwerken, und aus dem Scanner kam ein einziges PDF mit allem darin.</p></div></article>
+<article><img src="/assets/img/story-3.webp" width="1024" height="1024" alt="Zwei Hände legen einen Brief in ein Regal mit farbigen Fächern" loading=lazy><div><h3>Gefehlt hat kein weiteres Archiv, sondern eine Poststelle</h3><p>Ablagen gab es genug. Es fehlte jemand, der den Stapel durchgeht, ihn trennt, beschriftet und verteilt. Genau das macht DocuElevate heute, für die Post zu Hause und für die Belege im Beruf.</p></div></article>
+</div></div></section>
+
+<section class="band" id="fuer-wen"><div class="wrap two">
+<div><h2>Für die Post zu Hause</h2><p class="lead">Mehrere Menschen teilen sich einen Briefkasten und einen Scanner. In DocuElevate bilden sie einen Tribe: Gemeinsames ist für alle da, Privates bleibt privat, auch vor den Admins des Tribes.</p>
+<ul class="list">
+<li><b>Trennblätter mit Namen</b>Blatt drucken, vor den Brief legen, und der Brief geht direkt an diese Person.</li>
+<li><b>Ein Eingang für Unklares</b>Was niemandem zugeordnet ist, wartet im Eingang des Tribes, bis es jemand vergibt.</li>
+<li><b>Eigener Speicher für jeden</b>Jede Person verbindet ihre eigene Ablage, zum Beispiel Dropbox oder Nextcloud.</li>
+</ul></div>
+<img src="/assets/img/hero.webp" width="1536" height="1024" alt="Christian sortiert Briefe aus einem Scanner in ein Regal mit farbigen Fächern" loading=lazy>
+</div></section>
+
+<section class="band sky"><div class="wrap two">
+<img src="/assets/img/tine.webp" width="1024" height="1024" alt="Eine Fotografin macht aus einem Schuhkarton voller Belege einen sortierten Ordner" loading=lazy>
+<div><h2>Für den Schuhkarton voller Belege</h2><p class="lead">Tine fotografiert beruflich. Ihre Arbeit kann sie, Ablage nicht. DocuElevate macht aus dem Karton einen sortierten Ordner, mit dem ihre Steuerberatung sofort anfangen kann.</p>
+<ul class="list">
+<li><b><a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/ReceiptsSession.md">Einmal im Monat durchgehen</a></b>Du siehst, welcher Kontoauszug fehlt und welcher Beleg noch unklar ist.</li>
+<li><b><a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/DatevExport.md">Fertig übergeben</a></b>Als ZIP für DATEV Unternehmen online oder per Mail an WISO Steuer und Lexware Office.</li>
+<li><b><a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/YearBinder.md">Oder auf Papier</a></b>Ein ganzes Jahr als PDF mit Deckblatt, Register und Nummern zum Ausdrucken und Abheften.</li>
+</ul><p class="small">Dieser Bereich ist neu und noch im Aufbau. DocuElevate bucht nichts und ersetzt keine Steuerberatung. Tine ist eine erfundene Person.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>Vor dem Archiv, das du schon hast</h2><p class="lead">DocuElevate will dein Archiv nicht ersetzen. Es erledigt die Arbeit davor und liefert fertige Dokumente dorthin. <a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/PaperlessCompanion.md">Paperless-ngx</a> bekommt Titel, Datum, Absender und Schlagwörter gleich mit. Neben jede PDF kann eine <a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/AgentCompanionFiles.md">kleine Textdatei</a> gelegt werden, die auch KI-Assistenten lesen können.</p>
+<div class="io"><div><h3>Kommt herein über</h3><ul><li>Scanner per E-Mail</li><li>Scanner per SFTP</li><li>E-Mail-Postfächer</li><li>Upload im Browser</li><li>iPhone-App (Testphase)</li><li>Browser-Erweiterung</li><li>Überwachte Ordner</li><li>Programmierschnittstelle</li></ul></div><div><h3>Geht hinaus an</h3><ul><li>Dropbox</li><li>Google Drive</li><li>OneDrive</li><li>SharePoint</li><li>Nextcloud</li><li>WebDAV</li><li>Amazon S3</li><li>FTP und SFTP</li><li>iCloud Drive</li><li>Paperless-ngx</li><li>Notion</li><li>E-Mail</li></ul></div></div>
+</div></section>
+
+<section class="band blue" id="daten"><div class="wrap"><h2>Du bestimmst, wer mitliest</h2>
+<ul class="list">
+<li><b>Deine Dateien bleiben bei dir</b>Die fertigen Dokumente liegen in deinem eigenen Speicher, als normale PDFs. Du kannst jederzeit gehen.</li>
+<li><b>KI ist abschaltbar</b>Pro Konto und pro Quelle. Dann liest die Texterkennung auf dem Server, und kein Text geht an einen KI-Anbieter.</li>
+<li><b>Eigener Schlüssel, eigenes Modell</b>Nutze deinen eigenen KI-Zugang oder ein Modell, das bei dir zu Hause läuft, zum Beispiel über Ollama.</li>
+</ul><p class="small">Welche Dienste die gehostete Instanz einsetzt, steht offen in der <a href="https://app.docuelevate.org/data-processors">Liste der Auftragsverarbeiter</a>.</p></div></section>
+
+<section class="band sky" id="selbst"><div class="wrap two">
+<div><h2>Auf deinem eigenen Gerät</h2><p class="lead">Ein Container und ein Ordner für die Daten genügen, auf einem NAS, einem Raspberry Pi 4 oder 5 oder einem kleinen Server.</p>
+<pre tabindex="0"><code>docker run -d --name docuelevate \
+  -p 8000:8000 \
+  -v docuelevate:/data \
+  --restart unless-stopped \
+  ghcr.io/christianlouis/docuelevate:lite</code></pre>
+<p class="small">Danach öffnest du Port 8000. Die <a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/SingleContainer.md">Anleitung</a> sagt auch, was die kleine Variante nicht kann, etwa Volltextsuche und Office-Dateien.</p><p class="small">Alles ist Open Source unter Apache-2.0, ohne gesperrte Funktionen. Code, Fahrplan und offene Aufgaben liegen auf GitHub.</p>
+<div class="cta"><a class="btn" style="background:var(--blue);color:#fff" href="https://github.com/christianlouis/DocuElevate">Projekt auf GitHub</a></div></div>
+<div><img src="/assets/img/selfhost.webp" width="1536" height="1024" alt="Ein kleiner Heimserver, links Briefe, rechts drei farbige Ordner" loading=lazy><h3 style="margin-top:28px">Und fertig gehostet?</h3><p style="margin-top:8px">Die gehostete Instanz läuft, nimmt aber noch keine neuen Anmeldungen an. Wer schon ein Konto hat, kommt über „Anmelden“ hinein.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Christian Krakau-Louis</p><a href="/privacy.html">Datenschutz (englisch)</a><a href="/terms.html">Bedingungen (englisch)</a><a href="/support.html">Hilfe (englisch)</a><a href="/account-deletion.html">Konto löschen (englisch)</a><a href="/impressum.html">Impressum</a></div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
