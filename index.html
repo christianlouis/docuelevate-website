@@ -1,335 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DocuElevate – Intelligent Document Processing</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.14.9/dist/cdn.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="description" content="DocuElevate - Intelligent Document Processing and Management system for organizing and centralizing files to go paperless." />
-    <meta property="og:title" content="DocuElevate" />
-    <meta property="og:description" content="Intelligent document processing, OCR, metadata extraction, and document routing for self-hosted paperless workflows." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.docuelevate.org/" />
-    <link rel="canonical" href="https://www.docuelevate.org/" />
-  </head>
-  <body class="bg-white text-gray-900" x-data="{ showImprint: false }">
-    <!-- Add skip to main content link for keyboard users -->
-    <a href="#story" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-purple-700 text-white px-4 py-2 z-50">Skip to main content</a>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocuElevate: your mail, read, split and filed</title>
+<meta name="description" content="Put the whole stack of mail in the scanner. DocuElevate turns it into single, named documents and files each one for the right person. Open source, ready to run yourself.">
+<link rel="canonical" href="https://www.docuelevate.org/">
+<link rel="alternate" hreflang="en" href="https://www.docuelevate.org/">
+<link rel="alternate" hreflang="de" href="https://www.docuelevate.org/de/">
+<link rel="alternate" hreflang="x-default" href="https://www.docuelevate.org/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DocuElevate: your mail, read, split and filed">
+<meta property="og:description" content="Put the whole stack of mail in the scanner. DocuElevate turns it into single, named documents and files each one for the right person. Open source, ready to run yourself.">
+<meta property="og:url" content="https://www.docuelevate.org/">
+<meta property="og:image" content="https://www.docuelevate.org/assets/img/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m17.212 20.404l-.108-.885q-.57-.125-.938-.33q-.368-.204-.7-.577l-.835.334l-.539-.815l.689-.577q-.165-.531-.165-1.035t.165-1.034l-.689-.577l.539-.816l.835.335q.332-.393.7-.588q.369-.195.938-.32l.108-.885h1l.107.885q.57.125.938.32t.7.588l.835-.335l.539.816l-.689.576q.166.531.166 1.035t-.166 1.035l.689.577l-.539.815l-.834-.335q-.333.373-.701.578q-.369.205-.938.33l-.107.885zm.5-1.731q.882 0 1.518-.635q.636-.636.636-1.519t-.636-1.518t-1.518-.636t-1.519.636t-.635 1.518t.635 1.519t1.518.635M4 18V6v4.435V10zm.616 1q-.691 0-1.153-.462T3 17.384V6.616q0-.691.463-1.153T4.615 5h4.981l2 2h7.789q.69 0 1.153.463T21 8.616v2.294q-.238-.152-.479-.265q-.24-.112-.521-.21v-1.82q0-.269-.173-.442T19.385 8h-8.19l-2-2h-4.58q-.269 0-.442.173T4 6.616v10.769q0 .269.173.442t.443.173h6.748q.055.275.131.515t.186.485z"/></svg>DocuElevate</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#who">Who it is for</a><a href="#data">Your data</a><a href="#run">Run it yourself</a><a href="https://app.docuelevate.org/login">Sign in</a><a href="/de/" lang="de" hreflang="de">Deutsch</a></nav>
+</div></header>
+<main id="main">
+<section class="band blue hero"><div class="wrap">
+<div><h1>Your mail, read, split and filed</h1><p>Put the whole stack in the scanner. DocuElevate turns it into single documents with clear names and files each one for the right person, where your files already are.</p>
+<div class="cta"><a class="btn" href="#run">Install it yourself</a><a class="btn line" href="#how">See how it works</a></div></div>
+<div class="sorter" role="group" aria-label="One mixed scan becomes four documents for three recipients">
+<div class="scan"><span class="pile" aria-hidden="true"><i></i><i></i><i></i></span><div><b>One scan</b><span class="file">scan-20261214183022.pdf</span><br>10 pages, all mixed up</div></div>
+<div class="tray" style="--c:#f2a93b"><div class="who">Anna</div><ul><li><span class="pages" aria-hidden="true"><i class=pg></i><i class=pg></i><i class=pg></i></span><span class="file"><span>2026-12-08_</span><wbr><span>Health-Insurance_</span><wbr><span>Notice.pdf</span></span></li><li><span class="pages" aria-hidden="true"><i class=pg></i></span><span class="file"><span>2026-12-10_</span><wbr><span>Dentist_</span><wbr><span>Invoice.pdf</span></span></li></ul></div>
+<div class="tray" style="--c:#1b7f86"><div class="who">Ben</div><ul><li><span class="pages" aria-hidden="true"><i class=pg></i><i class=pg></i><i class=pg></i><i class=pg></i></span><span class="file"><span>2026-12-09_</span><wbr><span>Tax-Office_</span><wbr><span>Assessment.pdf</span></span></li></ul></div>
+<div class="tray" style="--c:#1e40af"><div class="who">Everyone</div><ul><li><span class="pages" aria-hidden="true"><i class=pg></i><i class=pg></i></span><span class="file"><span>2026-12-11_</span><wbr><span>Utilities_</span><wbr><span>Payment-Plan.pdf</span></span></li></ul></div>
+<p class="note">Example with invented documents. <button type="button" id="sort-again" hidden>Sort it again</button></p>
+</div></div></section>
 
-    <!-- Navigation -->
-    <header class="flex items-center justify-between px-6 py-4 shadow">
-      <div class="flex items-center space-x-2">
-        <img src="logo.svg" alt="DocuElevate Logo" class="w-10 h-10" />
-        <span class="text-2xl font-bold text-blue-700">DocuElevate</span>
-      </div>
-      <nav class="space-x-6" aria-label="Main Navigation">
-        <a href="#features" class="text-gray-600 hover:text-purple-700">Features</a>
-        <a href="#workflow" class="text-gray-600 hover:text-purple-700">Workflow</a>
-        <a href="#story" class="text-gray-600 hover:text-purple-700">Story</a>
-        <a href="#who" class="text-gray-600 hover:text-purple-700">Who Is It For?</a>
-        <a href="privacy.html" class="text-gray-600 hover:text-purple-700">Privacy</a>
-        <a href="support.html" class="text-gray-600 hover:text-purple-700">Support</a>
-        <a href="#imprint" class="text-gray-600 hover:text-purple-700" @click.prevent="showImprint = true" aria-haspopup="dialog">Impressum</a>
-        <a href="https://app.docuelevate.org/" class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-800">Open App</a>
-        <a href="https://github.com/christianlouis/DocuElevate" target="_blank" rel="noopener" class="bg-purple-700 text-white px-4 py-2 rounded hover:bg-purple-800">View on GitHub</a>
-      </nav>
-    </header>
+<section class="band" id="how"><div class="wrap"><h2>Scan once, and everything arrives</h2>
+<ol class="steps">
+<li><h3>Put the stack in</h3><p>Scanner, phone photo, mailbox or upload: it all lands in the same mail room. Printed separator sheets split a stack reliably, even without any AI.</p></li>
+<li><h3>Read and split</h3><p>DocuElevate finds the sender, date and type and gives every document a name. If you like, AI finds the places to split. When it is not sure, the scan stays whole and waits for you.</p></li>
+<li><h3>File it for the right person</h3><p>Everyone gets their mail in their own storage. If the page numbers show that a sheet is missing, you see it right away, before the original goes out with the waste paper.</p></li>
+</ol>
+<figure><img src="/assets/img/screens-en.webp" width="2000" height="871" alt="DocuElevate suggesting how to split one scan into four documents. The letters are invented." loading=lazy><figcaption>DocuElevate suggesting how to split one scan into four documents. The letters are invented.</figcaption></figure>
+</div></section>
 
-    <!-- Hero Section -->
-    <section class="text-center py-20 px-6 bg-gradient-to-r from-blue-700 to-purple-700 text-white" aria-labelledby="hero-heading">
-      <div class="max-w-4xl mx-auto">
-        <h1 id="hero-heading" class="text-5xl font-extrabold mb-4">Intelligent Document Processing & Management</h1>
-        <p class="text-xl mb-6">
-          Simplify your document workflow. Organize and centralize your files and effortlessly go paperless.
-        </p>
-        <p class="mb-8">
-          <a href="https://app.docuelevate.org/" class="inline-block bg-white text-blue-700 font-semibold px-5 py-3 rounded hover:bg-gray-100">Open production instance</a>
-        </p>
-        <img src="hero.jpg" alt="Hero Illustration" class="mx-auto rounded-xl shadow-lg w-full max-w-3xl" />
-      </div>
-    </section>
+<section class="band sky"><div class="wrap"><h2>Why DocuElevate exists</h2>
+<div class="story">
+<article><img src="/assets/img/story-1.webp" width="1024" height="1024" alt="Christian at the letterbox with his arms full of letters" loading=lazy><div><h3>It started out tidy</h3><p>Christian scanned every letter, invoice and receipt. The files were called <span class="file">scan-20190314182207.pdf</span>, and for a while that was fine.</p></div></article>
+<article><img src="/assets/img/story-2.webp" width="1024" height="1024" alt="Christian looking puzzled at one endless document from his scanner" loading=lazy><div><h3>Then everyone else’s mail joined in</h3><p>One letterbox, one scanner, several people. Health insurance sat next to the tax office and the utility bill, and the scanner produced a single PDF with all of it inside.</p></div></article>
+<article><img src="/assets/img/story-3.webp" width="1024" height="1024" alt="Christian placing the last letter in a sorted pigeonhole shelf" loading=lazy><div><h3>What was missing was a mail room, not another archive</h3><p>There were plenty of places to file things. Nobody was there to go through the stack, split it, label it and hand it out. That is what DocuElevate does today, for the mail at home and for receipts at work.</p></div></article>
+</div></div></section>
 
-    <section id="story" class="py-20 px-6 bg-white" aria-labelledby="story-heading">
-        <div class="max-w-4xl mx-auto">
-          <h2 id="story-heading" class="text-3xl font-bold text-center mb-12">Christian’s Journey</h2>
-      
-          <div class="space-y-24 md:grid md:grid-cols-2 md:gap-6 md:space-y-0 transition-all duration-700" x-data="{}">
-      
-            <div
-              class="bg-gray-50 rounded-xl shadow p-6 text-center opacity-0 transform translate-x-52 transition-all duration-1000 ease-out"
-              x-intersect.once="$el.classList.add('opacity-100', 'translate-x-0')"
-            >
-              <img src="story1.jpg" alt="Christian scanning documents with a home scanner" class="rounded-lg mb-6 w-full max-w-md mx-auto">
-              <p class="text-base text-gray-700">
-                Christian always believed in staying organized. Long before cloud storage and paperless offices became trendy, he had developed a meticulous routine: every invoice, receipt, and letter was scanned and saved as <code>scan-YYYYMMDDHHMMSS.pdf</code>.
-              </p>
-            </div>
-      
-            <div
-              class="bg-gray-50 rounded-xl shadow p-6 text-center opacity-0 transform -translate-x-52 transition-all duration-1000 ease-out"
-              x-intersect.once="$el.classList.add('opacity-100', 'translate-x-0')"
-            >
-              <img src="story2.jpg" alt="Overwhelmed Christian" class="rounded-lg mb-6 w-full max-w-md mx-auto">
-              <p class="text-base text-gray-700">
-                But as the years went by, the volume grew. What started as a neat system became a digital jungle. Naming conventions slipped. Folders named “Misc” multiplied. Searching became a nightmare.
-              </p>
-            </div>
-      
-            <div
-              class="bg-gray-50 rounded-xl shadow p-6 text-center opacity-0 transform translate-x-52 transition-all duration-1000 ease-out"
-              x-intersect.once="$el.classList.add('opacity-100', 'translate-x-0')"
-            >
-              <img src="story3.jpg" alt="Christian buried in documents" class="rounded-lg mb-6 w-full max-w-md mx-auto">
-              <p class="text-base text-gray-700">
-                Eventually, even finding a single document felt like digging through sand. OCR helped a little, but couldn’t understand context. Christian tried to reorganize, but the mess just grew. He wasn’t alone—others shared his pain.
-              </p>
-            </div>
-      
-            <div
-              class="bg-gray-50 rounded-xl shadow p-6 text-center opacity-0 transform -translate-x-52 transition-all duration-1000 ease-out"
-              x-intersect.once="$el.classList.add('opacity-100', 'translate-x-0')"
-            >
-              <img src="story4.jpg" alt="Happy Christian using DocuElevate" class="rounded-lg mb-6 w-full max-w-md mx-auto">
-              <p class="text-base text-gray-700">
-                Then came the breakthrough. With intelligent document processing, files were auto-tagged, renamed, and neatly filed. Christian could finally find anything in seconds—and get back to what really matters.
-              </p>
-            </div>
-      
-          </div>
-        </div>
-      </section>
+<section class="band" id="who"><div class="wrap two">
+<div><h2>For the mail at home</h2><p class="lead">Several people share one letterbox and one scanner. In DocuElevate they form a Tribe: shared mail is there for everyone, and private mail stays private, even from the Tribe’s admins.</p>
+<ul class="list">
+<li><b>Separator sheets with names</b>Print a sheet, put it in front of a letter, and the letter goes straight to that person.</li>
+<li><b>One inbox for the unclear ones</b>Whatever has no recipient waits in the Tribe inbox until someone assigns it.</li>
+<li><b>A reminder of what is due</b>Payments and dates from your letters appear in one list.</li>
+</ul></div>
+<img src="/assets/img/hero.webp" width="1536" height="1024" alt="Christian sorting letters from a scanner into a shelf with coloured compartments" loading=lazy>
+</div></section>
 
+<section class="band sky"><div class="wrap two">
+<img src="/assets/img/tine.webp" width="1024" height="1024" alt="A photographer turning a shoebox of receipts into a sorted binder" loading=lazy>
+<div><h2>For the shoebox full of receipts</h2><p class="lead">Tine is a photographer. She is good at her work and bad at filing. DocuElevate turns the box into a sorted folder her tax adviser can start on at once.</p>
+<ul class="list">
+<li><b><a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/ReceiptsSession.md">Go through it once a month</a></b>You see which bank statement is missing and which receipt is still unclear.</li>
+<li><b><a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/DatevExport.md">Hand it over</a></b>As a ZIP for DATEV Unternehmen online, or by mail to WISO Steuer and Lexware Office. All three are German tax tools.</li>
+<li><b><a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/YearBinder.md">Or on paper</a></b>A whole year as one PDF with a cover, tab sheets and numbers, ready to print and file.</li>
+</ul><p class="small">DocuElevate does no bookkeeping and does not replace a tax adviser. Tine is an invented person.</p></div>
+</div></section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-20 px-6 bg-gray-50" aria-labelledby="features-heading">
-      <div class="max-w-6xl mx-auto text-center">
-        <h2 id="features-heading" class="text-3xl font-bold mb-10">Key Features</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">OCR</h3>
-            <p>Extract text from scanned PDFs using Azure Document Intelligence.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">Cloud connections</h3>
-            <p>Connect Google Drive, Dropbox, OneDrive, Nextcloud, S3 and WebDAV with permissions you choose. The app requests access only when you start a connection.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">Apple roadmap</h3>
-            <p>Sign in with Apple and selecting iCloud files from the mobile app are planned and not yet available.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">Metadata Extraction</h3>
-            <p>Automatically identify document types, dates, and key details using OpenAI.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">PDF Conversion</h3>
-            <p>Convert Word, image, and email attachments to PDF using Gotenberg.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">Multi-Destination</h3>
-            <p>Send files to Dropbox, Nextcloud, S3, Paperless NGX, WebDAV, Google Drive, OneDrive, and more.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">IMAP Inbox Polling</h3>
-            <p>Pull documents from email inboxes automatically.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow">
-            <h3 class="text-xl font-semibold mb-2 text-blue-700">Fully Self-Hosted</h3>
-            <p>Run everything on your own server using Docker, Redis, Celery, and FastAPI.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="band"><div class="wrap"><h2>In front of the archive you already have</h2><p class="lead">DocuElevate does not want to replace your archive. It does the work before it and delivers finished documents there. <a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/PaperlessCompanion.md">Paperless-ngx</a> receives title, date, sender and tags along with the file. A <a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/howto/AgentCompanionFiles.md">small text file</a> can sit next to every PDF, so AI assistants can read it too.</p>
+<div class="io"><div><h3>Comes in through</h3><ul><li>Scanner by email</li><li>Scanner by SFTP</li><li>Mailboxes</li><li>Upload in the browser</li><li>iPhone app (in testing)</li><li>Browser extension</li><li>Watched folders</li><li>API</li></ul></div><div><h3>Goes out to</h3><ul><li>Dropbox</li><li>Google Drive</li><li>OneDrive</li><li>SharePoint</li><li>Nextcloud</li><li>WebDAV</li><li>Amazon S3</li><li>FTP and SFTP</li><li>iCloud Drive</li><li>Paperless-ngx</li><li>Notion</li><li>Email</li></ul></div></div>
+</div></section>
 
-    <section id="workflow" class="py-24 px-6 bg-white" aria-labelledby="workflow-heading">
-        <div class="max-w-6xl mx-auto text-center">
-          <h2 id="workflow-heading" class="text-4xl font-bold mb-16">Your Document Pipeline</h2>
-      
-          <!-- Step 1: Ingestion -->
-          <div class="mb-24">
-            <h3 class="text-2xl font-semibold text-blue-700 mb-4">Document Ingestion</h3>
-            <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-10">
-              Your documents enter the system through a variety of inputs—from scanners to inboxes and drop folders.
-              DocuElevate watches them all and picks up everything you throw at it.
-            </p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/scanner.jpg" alt="Scanner device connected to computer for document upload" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Upload from scanners with ADF or direct scan-to-folder support.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/gmail.jpg" alt="Gmail" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Connect Gmail inboxes and pull attachments using IMAP.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/mailin.jpg" alt="Generic IMAP" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Monitor any generic IMAP/POP3 mailbox for incoming documents.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/upload.jpg" alt="FTP Upload" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Upload files directly via web interface.</p>
-              </div>
-            </div>
-          </div>
-      
-          <!-- Step 2: Processing -->
-          <div class="mb-24">
-            <h3 class="text-2xl font-semibold text-purple-700 mb-4">Automated Document Processing</h3>
-            <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-10">
-              Inside the DocuElevate engine, your documents are transformed into structured data: OCR, metadata extraction, clean naming, and full-text indexing happen automatically.
-            </p>
-            <div class="bg-gray-100 rounded-xl p-6 shadow-lg">
-              <img src="workflow/processing.jpg" alt="Document Processing" class="mx-auto max-w-md sm:max-w-lg md:max-w-xl h-auto rounded-lg mb-6">
-              <ul class="text-left text-gray-700 text-base max-w-2xl mx-auto space-y-2 px-4">
-                <li>✓ PDF conversion via <strong>Gotenberg</strong></li>
-                <li>✓ OCR with <strong>Azure Document Intelligence</strong></li>
-                <li>✓ Metadata & date extraction via <strong>OpenAI</strong></li>
-                <li>✓ Summary generation, classification & consistent file naming</li>
-              </ul>
-            </div>
-          </div>
-      
-          <!-- Step 3: Distribution -->
-          <div class="mb-12">
-            <h3 class="text-2xl font-semibold text-teal-700 mb-4">Distribution & Export</h3>
-            <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-10">
-              Once processed, documents are sent where they belong—your favorite cloud, local archive, document management system, or inbox.
-            </p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/dropbox.jpg" alt="Dropbox" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Instantly sync to Dropbox for personal or team use.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/nextcloud.jpg" alt="Nextcloud" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Push to your own Nextcloud instance with tags.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/paperless.jpg" alt="Paperless NGX" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Hand off structured files to Paperless NGX for archiving.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/onedrive.jpg" alt="OneDrive" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Export to Microsoft OneDrive for office integration.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/googledrive.jpg" alt="Google Drive" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Route into folders in Google Drive automatically.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/s3.jpg" alt="Amazon S3" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Archive in Amazon S3 or MinIO with bucket rules.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/email.jpg" alt="Email Forwarding" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Send documents via email—great for approval loops or handoffs.</p>
-              </div>
-              <div class="bg-gray-100 rounded-xl p-4 shadow">
-                <img src="workflow/ftp.jpg" alt="FTP/SFTP" class="w-full h-auto rounded-lg mb-4">
-                <p class="text-sm text-gray-600">Use FTP and SFTP for automated file delivery.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-    <!-- Who Is It For Section -->
-    <section id="who" class="py-20 px-6" aria-labelledby="who-heading">
-      <div class="max-w-6xl mx-auto">
-        <h2 id="who-heading" class="text-3xl font-bold text-center mb-10">Who Is It For?</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-          <div class="p-6 bg-white rounded-xl shadow text-center">
-            <h3 class="text-xl font-semibold text-purple-700 mb-2">Data Hoarders</h3>
-            <p>Index and enrich your 10,000+ PDFs automatically. No more chaotic archives.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow text-center">
-            <h3 class="text-xl font-semibold text-purple-700 mb-2">Zero-Paper Enthusiasts</h3>
-            <p>Turn your household into a paperless fortress. DocuElevate is your digital vault.</p>
-          </div>
-          <div class="p-6 bg-white rounded-xl shadow text-center">
-            <h3 class="text-xl font-semibold text-purple-700 mb-2">Tech-Savvy People</h3>
-            <p>Docker, API, IMAP, AI — if you know the stack, DocuElevate puts you in control.</p>
-          </div>
-        </div>
-      </div>
-      <div class="mt-16 text-center">
-        <a href="#" class="inline-block bg-purple-700 text-white px-6 py-3 rounded-lg shadow hover:bg-purple-800 transition" aria-label="Back to top of page">Back to Top</a>
-      </div>
-    </section>
+<section class="band blue" id="data"><div class="wrap"><h2>You decide who reads along</h2>
+<ul class="list">
+<li><b>Your files stay with you</b>Finished documents live in your own storage as ordinary PDFs. You can leave at any time.</li>
+<li><b>AI can be switched off</b>Per account and per source. Text recognition then runs on the server, and no text goes to an AI provider.</li>
+<li><b>Your own key, your own model</b>Use your own AI account, or a model that runs at home, for example with Ollama.</li>
+</ul><p class="small">The services used by the hosted instance are listed openly on the <a href="https://app.docuelevate.org/data-processors">data processors page</a>.</p></div></section>
 
-    <!-- Integration Logos -->
-    <section class="py-16 px-6 bg-gray-100" aria-label="Technologies used">
-      <div class="max-w-6xl mx-auto text-center">
-        <h2 class="text-2xl font-semibold mb-6">Built With</h2>
-        <div class="flex flex-wrap justify-center gap-6">
-          <a href="https://gotenberg.dev/" target="_blank" rel="noopener" aria-label="Gotenberg - Opens in a new window"><img src="logos/gotenberg.png" class="h-8" alt="Gotenberg logo" /></a>
-          <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener" aria-label="FastAPI - Opens in a new window"><img src="logos/fastapi.svg" class="h-8" alt="FastAPI logo" /></a>
-          <a href="https://redis.io/" target="_blank" rel="noopener" aria-label="Redis - Opens in a new window"><img src="logos/redis.svg" class="h-8" alt="Redis logo" /></a>
-          <a href="https://docs.celeryq.dev/" target="_blank" rel="noopener" aria-label="Celery - Opens in a new window"><img src="logos/celery.png" class="h-8" alt="Celery logo" /></a>
-          <a href="https://goauthentik.io/" target="_blank" rel="noopener" aria-label="Authentik - Opens in a new window"><img src="logos/authentik.svg" class="h-8" alt="Authentik logo" /></a>
-          <a href="https://www.sqlite.org/" target="_blank" rel="noopener" aria-label="SQLite - Opens in a new window"><img src="logos/sqlite.svg" class="h-8" alt="SQLite logo" /></a>
-          <a href="https://openai.com/" target="_blank" rel="noopener" aria-label="OpenAI - Opens in a new window"><img src="logos/openai.svg" class="h-8" alt="OpenAI logo" /></a>
-          <a href="https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence" target="_blank" rel="noopener" aria-label="Azure Document Intelligence - Opens in a new window"><img src="logos/azure.svg" class="h-8" alt="Azure Document Intelligence logo" /></a>
-          <a href="https://tailwindcss.com/" target="_blank" rel="noopener" aria-label="Tailwind CSS - Opens in a new window"><img src="logos/tailwind.svg" class="h-8" alt="Tailwind CSS logo" /></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer & Imprint -->
-    <footer class="py-6 text-center text-gray-500 text-sm">
-      &copy; 2025 Christian Krakau-Louis. Built with ❤️ for digital organization.
-      <br />
-      <a href="privacy.html" class="text-blue-600 hover:underline mr-3">Privacy</a>
-      <a href="terms.html" class="text-blue-600 hover:underline mr-3">Terms</a>
-      <a href="support.html" class="text-blue-600 hover:underline mr-3">Support</a>
-      <a href="account-deletion.html" class="text-blue-600 hover:underline mr-3">Account deletion</a>
-      <button @click="showImprint = true" class="text-blue-600 hover:underline" aria-haspopup="dialog" aria-expanded="false">Impressum</button>
-    </footer>
-
-    <!-- Impressum Modal -->
-    <div x-show="showImprint" class="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="impressum-title">
-      <div @click.away="showImprint = false" class="bg-white rounded-lg shadow-lg p-6 max-w-xl w-full text-left text-sm">
-        <h2 id="impressum-title" class="text-2xl font-bold mb-4">Impressum</h2>
-        <p><strong>Angaben gemäß § 5 TMG</strong></p>
-        <p class="mt-2">
-          Christian Louis IT Beratung<br />
-          Alter Steinweg 3<br />
-          20459 Hamburg<br />
-          Deutschland
-        </p>
-        <p class="mt-4"><strong>Vertreten durch:</strong><br />Christian Krakau-Louis</p>
-        <p class="mt-4"><strong>Kontakt</strong><br />
-          Fax: +49 40 97074609<br />
-          E-Mail: <a href="mailto:christianlouis@gmail.com" class="text-blue-600 hover:underline">christianlouis@gmail.com</a>
-        </p>
-        <p class="mt-4"><strong>Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:</strong><br />
-          DE202899017
-        </p>
-        <p class="mt-4 text-xs text-gray-500">
-          Dieses Projekt ist Teil einer Open-Source-Initiative. Alle Rechte vorbehalten.
-        </p>
-        <button @click="showImprint = false" class="mt-6 text-blue-700 font-bold hover:underline" aria-label="Close impressum dialog">Schließen</button>
-      </div>
-    </div>
-
-    <!-- Add keyboard trap navigation for modal -->
-    <script>
-      document.addEventListener('alpine:init', () => {
-        Alpine.data('keyboardTrap', () => ({
-          init() {
-            this.$watch('showImprint', value => {
-              if (value) {
-                this.$nextTick(() => {
-                  this.$refs.closeButton.focus()
-                })
-              }
-            })
-          }
-        }))
-      })
-    </script>
-  </body>
+<section class="band sky" id="run"><div class="wrap two">
+<div><h2>On your own device</h2><p class="lead">One container and one folder for the data are enough, on a NAS, a Raspberry Pi 4 or 5, or a small server.</p>
+<pre tabindex="0"><code>docker run -d --name docuelevate \
+  -p 8000:8000 \
+  -v docuelevate:/data \
+  --restart unless-stopped \
+  ghcr.io/christianlouis/docuelevate:lite</code></pre>
+<p class="small">Then open port 8000. The <a href="https://github.com/christianlouis/DocuElevate/blob/main/docs/SingleContainer.md">guide</a> also says what the small version leaves out, such as full-text search and Office files.</p><p class="small">Everything is open source under Apache-2.0, with no locked features. The code, the roadmap and the open tasks are on GitHub.</p>
+<div class="cta"><a class="btn" style="background:var(--blue);color:#fff" href="https://github.com/christianlouis/DocuElevate">Project on GitHub</a></div></div>
+<div><img src="/assets/img/selfhost.webp" width="1024" height="1024" alt="A small home server with letters flying in" loading=lazy><h3 style="margin-top:28px">What about a hosted version?</h3><p style="margin-top:8px">The hosted instance is running but does not accept new sign-ups yet. If you already have an account, use “Sign in”.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Christian Krakau-Louis</p><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/support.html">Support</a><a href="/account-deletion.html">Account deletion</a><a href="/impressum.html">Imprint (German)</a></div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
 </html>
