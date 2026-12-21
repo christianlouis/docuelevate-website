@@ -1,7 +1,7 @@
 @font-face{font-family:"Familjen Grotesk";src:url(/assets/fonts/familjen-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Source Sans 3";src:url(/assets/fonts/source-sans-3-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
-:root{color-scheme:light;--blue:#1e40af;--deep:#142c7c;--ink:#10213f;--soft:#4a5975;--sky:#e8effa;--line:#cbd8ee;--gold:#f2a93b;--teal:#1b7f86;--display:"Familjen Grotesk",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+:root{color-scheme:light;--blue:#1e40af;--deep:#142c7c;--ink:#10213f;--soft:#4a5975;--sky:#e0edfd;--line:#cbd8ee;--gold:#f2a93b;--teal:#1b7f86;--display:"Familjen Grotesk",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
@@ -13,6 +13,7 @@ p{margin:0;max-width:62ch}
 a{color:var(--blue);text-underline-offset:.18em}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 img{max-width:100%;height:auto;display:block}
+main img{border-radius:14px}
 code,.file{font-family:var(--mono);font-size:.86em;overflow-wrap:anywhere}
 .band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
 .wrap{max-width:1180px;margin-inline:auto}
